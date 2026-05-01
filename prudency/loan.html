@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="registration.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>membership</title>
+</head>
+
+<body>
+  <h1 class="loan">Loan Application</h1>
+  <form action="/register" method="post">
+    <input type="text" placeholder="name">
+    <label for="address">Address:</label>
+    <input type="text" placeholder="Address">
+    <label for="phone">phone</label>
+    <input type="tel" name="mobile" id="phone" pattern="[0-9]{3}[0-9]{3}[0-9]{4}" placeholder="09034011250" required>
+    <label for="mail">Email:</label>
+    <input type="text" placeholder="Email">
+    <label for="amount">Amount Aproved </label>
+    <input type="text" placeholder="amount ">
+    <label for="Approve">date of Application</label>
+    <input type="text" placeholder="dd/mm/yy">
+    <label for="Approve">date of Approved</label>
+    <input type="text" placeholder="dd/mm/yy">
+    <label for="repay">date of Repayment</label>
+    <input type="text" placeholder="dd/mm/yy">
+    <label for="NIN">NIN</label>
+    <input type="text" placeholder="NIN">
+    <label for="charge">Interest Charged</label>
+    <input type="text" placeholder="interest charged">
+    <label for="AccountName ">Account Name</label>
+    <input type="text" placeholder="Account Name">
+    <label for="accounrNumber">Account Number</label>
+    <input type="text" placeholder="accounr Number">
+    <label for="bank">Bank</label>
+    <input type="text" placeholder="Bank">
+  </form>
+
+  <h3 class="guarantor">Guarantor's Form</h3>
+  <form action="">
+    <input type="text" placeholder="Name">
+    <label for="adress">Address</label>
+    <input type="text" placeholder="Address">
+    <label for="numer">membership numer</label>
+    <input type="text" placeholder="membership no.">
+    <label for="tel"> Phone</label>
+    <input type="tel" name="phone" pattern="[0-9]{3} [0-9]{4} [0-9]{3}">
+    <label for="nin">NIN</label>
+    <input type="text" placeholder="NIN"><br><br>
+    <div class="submit">
+      <input type="submit" name="sumbit" class="button">
+    </div>
+    
+  </form>
+</body>
+
+</html>

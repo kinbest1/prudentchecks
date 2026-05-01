@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="registration.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>membership</title>
+  </head>
+  <body>
+    <form action="/register" method="post">
+      <h2 class="data">personal Data:</h2>
+      <div class="data-info">
+        <label for="firstName">First Name:</label>
+        <input type="text" name="firstName" id="name" required />
+        <label for="lasttName">Last Name:</label>
+        <input type="text" name="lastName" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="last">Date of Birth:</label>
+        <input type="text" name="lastS" id="name" required />
+      </div>
+      <div class="data-info">
+        <input type="radio" name="gender" id="name" required />
+        <label for="gender">male:</label>
+        <input type="radio" name="gender" id="name" required />
+        <label for="gender">female:</label>
+      </div>
+      <div class="data-info">
+        <label for="mobile">mobile info:</label>
+        <input
+          type="tel"
+          name="mobile"
+          id="phone"
+          pattern="[0-9]{3}[0-9]{3}[0-9]{4}"
+          placeholder="09034011250"
+          required
+        />
+      </div>
+      <div class="data-info">
+        <label for="email">Email:</label>
+        <input
+          type="text"
+          name="email"
+          id="name"
+          placeholder="prudent@gmail.com"
+          required
+        />
+      </div>
+      <div class="data-info">
+        <label for="adress">adress:</label>
+        <input type="text" name="adress" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="contact-address"
+          >contact Address(different from above):</label
+        >
+        <input type="text" name="contact-address" id="name" required />
+      </div>
+
+      <div class="data-info">
+        <label for="origin">state of origin</label>
+        <input type="text" name="origin" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="nature">nature of business/work:</label>
+        <input type="text" name="nature" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="account">account number/bank name:</label>
+        <input type="text" name="account" id="name" required />
+      </div>
+      <div class="data-info">
+        <h3 class="identification">Means of indentification</h3>
+        <small>eg Voter's card, National Id, Driver's Lincese, Etc</small>
+        <label for="id">id type:</label>
+        <input
+          type="text"
+          name="id"
+          id="name"
+          placeholder="National Id,voter's Card etc..."
+          required
+        />
+      </div>
+      <div class="data-info">
+        <label for="contribution">Monthly Contribution:</label>
+        <input type="text" name="contribution" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="commencement">Commencement Date :</label>
+        <input type="text" name="commencement" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="kin">Next of Kin:</label>
+        <input type="text" name="kin" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="kinAddress">address Of Next Of Kin:</label>
+        <input type="text" name="kinAddress" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="kinNumber">Contact Of Next Of Kin:</label>
+        <input type="text" name="kinNumber" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="kinAccount">Account Of next Of Kin/Bank:</label>
+        <input type="text" name="kinAccount" id="name" required />
+      </div>
+      <div class="data-info">
+        <label for="kinAccount">gender Of Kin:</label>
+        <input type="text" name="kinAccount" id="name" required />
+      </div>
+      <div class="submit">
+        <a href="Admin.html" class="submit">
+          <input type="submit" text="submit" class="button" />
+        </a>
+      </div>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+body {
+  justify-content: center;
+  margin: 0px;
+  padding: 0px;
+}
+.display-inline-block {
+  background-color: rgb(14, 42, 93);
+  justify-content: center;
+  display: flex;
+  padding: 100px;
+}
+.personal-information {
+  margin: 24px;
+}
+.profile-image {
+  padding: 100px;
+}
+.all-p-info {
+  font-size: larger;
+  font-weight: bold;
+}
+/* .image-photo {
+  width: 150px;
+} */
+@media (max-width: 1070px) {
+}
+@media (max-width: 900px) {
+}
+@media (max-width: 660px) {
+  .personal-information {
+    margin-left: 80px;
+    width: fit-content;
+  }
+  .all-p-info {
+    font-size: large;
+    font-weight: bold;
+    white-space: initial;
+    margin-left: 30px;
+  }
+  .data-information {
+    margin-left: 30px;
+    color: aliceblue;
+  }
+  .image-photo {
+  }
+}
+@media (max-width: 480px) {
+  .personal-information {
+    margin-left: 80px;
+    width: fit-content;
+  }
+  .all-p-info {
+    font-size: large;
+    font-weight: 400;
+    white-space: initial;
+  }
+  .image-photo {
+    width: 120px;
+  }
+  .display-inline-block {
+    display: block;
+    padding-top: 0px;
+    justify-items: center;
+  }
+}

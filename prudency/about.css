@@ -1,0 +1,65 @@
+body{
+  background-color: darkgoldenrod;
+}
+.about-div{
+  display: block;
+  justify-items: center;
+  align-items: center;
+  margin-top: 2%;
+  padding-left: 40px;
+  padding-right: 40px;
+  
+}
+
+.about-head{
+  background-color: darkgreen;
+  color: white;
+  padding: 8px;
+}
+.about{
+  width: 500px;
+  font-size: larger;
+}
+.join-us-call,.listing,.rates,.ul-listos,.phrase,.memberdhip,.calls,.num1{
+  font-size: larger;
+}
+
+@media(max-width:660px){
+  .about,
+  .join,
+    .listing,
+    .rates,
+    .ul-listos,
+    .phrase,
+    .memberdhip,
+    .calls,
+    .num1,.about {
+      font-size: medium;
+      justify-content: center;
+
+    }
+
+    .about-div {
+      padding-right: 40px;
+    }
+
+    .about{
+      width: 350px;
+      font-size: medium;
+      padding: 25px;
+    }
+    .more-info{
+      text-align: center;
+      
+    }
+
+    
+    .about-div {
+    padding: 0px 30px 0px 30px;
+    }
+}
+@media(max-width:480px) {
+  .about{
+
+  }
+}
